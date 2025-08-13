@@ -1,0 +1,80 @@
+git init
+git add .
+git commit -m "Initial commit"
+
+body{
+  background-color: #88abf1;
+}
+
+.todo5-container {
+  width: 650px;
+  margin-left: 180px;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 30px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.todo5-container.dark {
+  background: rgba(20,20,20,0.6);
+  color: #fff;
+}
+
+h1 { text-align: center; margin-bottom: 25px; }
+
+.mode-toggle { display: flex; justify-content: center; margin-bottom: 20px; }
+.mode-toggle button { padding: 8px 16px; border-radius: 12px; border: none; cursor: pointer; background-color: #ff7e5f; color: #fff; transition: 0.2s; }
+.mode-toggle button:hover { background-color: #eb5746; }
+
+.input-section { display: flex; gap: 12px; margin-bottom: 15px; }
+input { flex: 1; padding: 10px; border-radius: 12px; border: 1px solid #ccc; font-size: 16px; }
+
+button { padding: 10px 16px; border-radius: 12px; border: none; background-color: #4f86f7; color: white; cursor: pointer; transition: 0.2s; }
+button:hover { background-color: #3a6fd0; }
+
+.search-input { width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 12px; border: 1px solid #ccc; }
+
+.filter-buttons { display: flex; justify-content: center; gap: 8px; margin-bottom: 15px; }
+.filter-buttons button { background-color: rgba(200,200,200,0.5); color: #333; }
+.filter-buttons button.active { background-color: #4f86f7; color: white; }
+
+.bulk-actions { display: flex; justify-content: space-between; margin-bottom: 20px; }
+
+ul { list-style: none; padding: 0; margin: 0; }
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+.todo5-container.dark .todo-item { background: rgba(40,40,40,0.5); }
+.todo-item:hover { transform: translateY(-3px); background: rgba(255,255,255,0.6); }
+
+.todo-item.completed span { text-decoration: line-through; color: #888; }
+.todo-item span { cursor: pointer; }
+
+.todo-item input { flex: 1; padding: 6px; margin-right: 6px; border-radius: 10px; border: 1px solid #ccc; }
+
+.actions { display: flex; gap: 6px; }
+
+.empty-text { text-align: center; font-style: italic; color: #555; margin-top: 12px; }
+.todo5-container.dark .empty-text { color: #ccc; }
+.todo-item.dragging {
+  background-color: rgba(79, 134, 247, 0.6);
+  transform: rotate(1deg);
+  transition: background-color 0.2s ease;
+}
+
+button{
+  margin: 5px;
+}
